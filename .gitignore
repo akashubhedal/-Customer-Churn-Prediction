@@ -1,0 +1,16 @@
+
+venv/
+.venv/
+
+__pycache__/
+*.pyc
+
+.env
+.streamlit/secrets.toml
+
+customer_churn.db
+*.sqlite
+*.sqlite3
+
+.DS_Store
+Thumbs.db
