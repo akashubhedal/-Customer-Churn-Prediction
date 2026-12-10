@@ -1,6 +1,6 @@
-<<<<<<< HEAD
 
-# Customer Churn Prediction using Machine Learning
+
+# Customer Churn Prediction 
 
 ## Project Overview
 This project predicts whether a customer is likely to leave a telecom service using Machine Learning algorithms.
@@ -91,8 +91,3 @@ SQLite is used to store customer information and prediction results.
 
 The database is created automatically when the application runs.
 
-## Author
-Akash Ubhedal
-=======
-# -Customer-Churn-Prediction
->>>>>>> a058510db0ab7a03a020068dc41b96318766452b
